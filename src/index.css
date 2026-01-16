@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+/* List styles */
+.list-container-head {
+  background-color: rgb(137, 111, 211);
+  color: white;
+  font-weight: 800;
+}
+.list-container-head li {
+  margin-left: -80px;
+}
+.list-container {
+  display: flex;
+  justify-content: space-around;
+  list-style-type: none;
+  border: 1px solid rebeccapurple;
+  margin: 0;
+  padding: 10px;
+}
+
+/* Link styles */
+.nav-list {
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+  margin-block: 20px;
+  background-color: rgba(138, 111, 211, 0.342);
+  padding: 10px;
+}
+
+/* Add user container styles */
+.add-user-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+.add-user-container h1 {
+  color: rebeccapurple;
+}
+.add-user-container input {
+  width: 32%;
+  padding: 8px 12px;
+  border: 2px solid rebeccapurple;
+  outline: none;
+  border-radius: 6px;
+  color: rebeccapurple;
+  cursor: pointer;
+}
+.add-user-container button {
+  background-color: rebeccapurple;
+  color: white;
+  padding: 6px 24px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: all ease-in-out 0.4s;
+}
+.add-user-container button:hover {
+  background-color: rgba(138, 111, 211, 0.342);
+  color: rebeccapurple;
+}
+/* Button list */
+.btn-list {
+  display: flex;
+  gap: 10px;
+}
